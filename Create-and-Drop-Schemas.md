@@ -16,8 +16,6 @@ CREATE TABLE new_table_1
 );
 ```
 
-***Drop Tables***
-
 ```sql
 DROP TABLE WarehouseTutorial.tutorial_schema.new_table_1;
 
