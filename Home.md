@@ -25,3 +25,5 @@ The pages displayed below correspond to the lectures in the section **Data Wareh
 [SQL Execution Order](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/SQL-Execution-Order)
 
 [Create Table As Select](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Create-Table-As-Select)
+
+[Updating and Deleting Records](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Updating-and-Deleting-Records)
