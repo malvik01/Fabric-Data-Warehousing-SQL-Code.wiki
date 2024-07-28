@@ -23,3 +23,5 @@ The pages displayed below correspond to the lectures in the section **Data Wareh
 [Joining Data](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Joining-Data)
 
 [SQL Execution Order](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/SQL-Execution-Order)
+
+[Create Table As Select](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Create-Table-As-Select)
