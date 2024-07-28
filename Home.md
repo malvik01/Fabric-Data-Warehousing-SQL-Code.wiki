@@ -11,3 +11,9 @@ The pages displayed below correspond to the lectures in the section **Data Wareh
 [The Select Statement](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/The-Select-Statement)
 
 [Selecting Distinct Records](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Selecting-Distinct-Records)
+
+[Functions and Expressions](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Functions-and-Expressions)
+
+[Ordering and Limiting your Results](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Ordering-and-Limiting-your-Results)
+
+[Filtering Records](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Filtering-Records)
