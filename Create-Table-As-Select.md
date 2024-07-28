@@ -1,6 +1,8 @@
 ### Links and Resources
 https://learn.microsoft.com/en-us/sql/t-sql/statements/create-table-as-select-azure-sql-data-warehouse?view=fabric
 
+
+### SQL Code
 ```sql
 create table WarehouseTutorial.tutorial_schema.users_ctas
 as
