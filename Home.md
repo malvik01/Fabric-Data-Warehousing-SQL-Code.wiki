@@ -29,3 +29,5 @@ The pages displayed below correspond to the lectures in the section **Data Wareh
 [Updating and Deleting Records](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Updating-and-Deleting-Records)
 
 [Subqueries](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Subqueries)
+
+[Views](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Views)
