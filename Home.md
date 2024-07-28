@@ -5,3 +5,5 @@ The pages displayed below correspond to the lectures in the section **Data Wareh
 [Create and Drop Schemas](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Create-and-Drop-Schemas)
 
 [Create and Drop Tables](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Create-and-Drop-Tables)
+
+[Inserting Records Into a Table (and first look at the Select Statement](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Inserting-Records-into-a-Table-(and-first-look-at-the-Select-Statement)
