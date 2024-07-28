@@ -17,3 +17,9 @@ The pages displayed below correspond to the lectures in the section **Data Wareh
 [Ordering and Limiting your Results](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Ordering-and-Limiting-your-Results)
 
 [Filtering Records](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Filtering-Records)
+
+[Grouping and Aggregating](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Grouping-and-Aggregating)
+
+[Joining Data](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Joining-Data)
+
+[SQL Execution Order](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/SQL-Execution-Order)
