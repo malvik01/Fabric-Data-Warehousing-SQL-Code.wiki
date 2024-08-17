@@ -22,6 +22,7 @@ select
 *
 from WarehouseTutorial.tutorial_schema.new_table_1;
 ```
+
 ```sql
 insert into WarehouseTutorial.tutorial_schema.new_table_1
 VALUES 
@@ -34,6 +35,12 @@ VALUES
 (11, 'hello2', '2021-01-01'),
 (12, 'hello3', '2022-01-01')
 ;
+```
+
+```sql
+insert into WarehouseTutorial.tutorial_schema.new_table_1
+VALUES 
+('hello', 'hello', '2020-01-01');
 ```
 
 ```sql
