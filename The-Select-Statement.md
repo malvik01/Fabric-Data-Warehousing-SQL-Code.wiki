@@ -27,6 +27,10 @@ select id as order_id from tutorial_schema.orders;
 ```
 
 ```sql
+select id, id as order_id from tutorial_schema.orders;
+```
+
+```sql
 select id as order_id, price as unit_price from tutorial_schema.orders;
 ```
 
