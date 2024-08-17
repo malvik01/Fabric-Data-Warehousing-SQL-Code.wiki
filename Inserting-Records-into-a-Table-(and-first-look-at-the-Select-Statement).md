@@ -31,12 +31,6 @@ VALUES
 ```sql
 insert into WarehouseTutorial.tutorial_schema.new_table_1
 VALUES 
-(10, 'hello again', '2020-01-01');
-```
-
-```sql
-insert into WarehouseTutorial.tutorial_schema.new_table_1
-VALUES 
 (11, 'hello2', '2021-01-01'),
 (12, 'hello3', '2022-01-01')
 ;
