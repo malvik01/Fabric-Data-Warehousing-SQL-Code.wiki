@@ -10,7 +10,11 @@ first_column int NOT NULL, second_column varchar(10), third_column date
 );
 ```
 ```sql
-select first_column, second_column, third_column from WarehouseTutorial.tutorial_schema.new_table_1;
+select 
+first_column, 
+second_column, 
+third_column 
+from WarehouseTutorial.tutorial_schema.new_table_1;
 ```
 
 ```sql
