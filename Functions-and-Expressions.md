@@ -42,7 +42,7 @@ select id, created_at, format(created_at, 'MMMM / yy') as month_year from tutori
 -- case expression
 ```sql
 select
-price,
+unit_price,
 case
   when unit_price > 80 then 'high'
   when unit_price > 20 then 'moderate'
