@@ -1,6 +1,6 @@
 ### Links and Resources
 https://learn.microsoft.com/en-us/sql/t-sql/functions/functions?view=sql-server-ver16
-
+https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings
 https://learn.microsoft.com/en-us/sql/t-sql/language-elements/expressions-transact-sql?view=sql-server-ver16
 
 ### SQL Code
