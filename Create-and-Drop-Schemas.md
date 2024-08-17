@@ -1,23 +1,12 @@
+### Links and Resources
+https://learn.microsoft.com/en-us/sql/t-sql/statements/create-schema-transact-sql?view=fabric
+https://learn.microsoft.com/en-us/sql/t-sql/statements/drop-schema-transact-sql?view=fabric
+
+### SQL Code
 ```sql
-CREATE TABLE WarehouseTutorial.tutorial_schema.new_table_1
-(
-   first_column int NOT NULL,
-   second_column varchar(10),
-   third_column date
-);
+CREATE SCHEMA tutorial_schema;
 ```
 
 ```sql
-CREATE TABLE new_table_1
-(
-   first_column int NOT NULL,
-   second_column varchar(10),
-   third_column date
-);
-```
-
-```sql
-DROP TABLE WarehouseTutorial.tutorial_schema.new_table_1;
-
-DROP TABLE new_table_1;
+DROP SCHEMA tutorial_schema;
 ```
