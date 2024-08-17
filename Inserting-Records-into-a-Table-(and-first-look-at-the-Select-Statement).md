@@ -48,6 +48,11 @@ insert into WarehouseTutorial.tutorial_schema.new_table_1
 VALUES 
 (100, 100, '2020-01-01');
 ```
+```sql
+insert into WarehouseTutorial.tutorial_schema.new_table_1
+VALUES 
+(100, 'hello4', '30-01-2021');
+```
 
 ```sql
 insert into WarehouseTutorial.tutorial_schema.new_table_1
