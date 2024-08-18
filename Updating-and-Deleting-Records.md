@@ -21,5 +21,10 @@ where id = 2482;
  ```
 
 ```sql
+delete from tutorial_schema.users_ctas
+where id = 2982;
+```
+
+```sql
 delete from tutorial_schema.users_ctas;
 ```
