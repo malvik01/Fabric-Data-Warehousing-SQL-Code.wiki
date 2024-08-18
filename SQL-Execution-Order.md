@@ -1,4 +1,6 @@
 ### Links and Resources
+https://www.geeksforgeeks.org/order-of-execution-of-sql-queries/
+
 https://stackoverflow.com/questions/68012344/sql-order-of-execution-vs-order-of-writing
 
 ### SQL Code
