@@ -28,3 +28,7 @@ where id = 2982;
 ```sql
 delete from tutorial_schema.users_ctas;
 ```
+
+```sql
+drop table tutorial_schema.users_ctas;
+```
