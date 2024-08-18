@@ -32,4 +32,7 @@ The pages displayed below correspond to the lectures in the section **Data Wareh
 
 [Views](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Views)
 
+[Zero Copy Clones and Time Travel](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Zero-Copy-Clones-and-Time-Travel)
+
 [Stored Procedures](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Stored-Procedures)
+
