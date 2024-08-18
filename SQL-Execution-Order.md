@@ -4,6 +4,15 @@ https://www.geeksforgeeks.org/order-of-execution-of-sql-queries/
 https://stackoverflow.com/questions/68012344/sql-order-of-execution-vs-order-of-writing
 
 ### SQL Code
+
+```sql
+-- invalid column reference in where clause
+SELECT
+category as product_category
+from tutorial_schema.products 
+where product_category = 'Gadget';
+```
+
 ```sql
 SELECT
 category as product_category
