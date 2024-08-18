@@ -36,3 +36,5 @@ The pages displayed below correspond to the lectures in the section **Data Wareh
 
 [Stored Procedures](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Stored-Procedures)
 
+[Preparing the Presentation Layer and Semantic Model](https://github.com/malvik01/Fabric-Data-Warehousing-SQL-Code/wiki/Preparing-the-Presentation-Layer-and-Semantic-Model)
+
