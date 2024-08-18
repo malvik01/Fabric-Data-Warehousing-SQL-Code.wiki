@@ -37,7 +37,7 @@ EXEC tutorial_schema.demo_proc 80;
 
 ```sql
 ALTER PROCEDURE 
-    tutorial_schema.demo_proc (@price DECIMAL(10,2) = 80)
+    tutorial_schema.demo_proc (@price DECIMAL(10,2) = 0)
 AS 
 SELECT * FROM tutorial_schema.orders WHERE total > @price;
 ```
