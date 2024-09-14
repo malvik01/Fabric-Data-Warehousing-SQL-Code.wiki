@@ -16,7 +16,8 @@ o.*,
 p.*
 FROM tutorial_schema.orders o
 JOIN tutorial_schema.products p
-ON o.product_id = p.id```
+ON o.product_id = p.id
+```
 
 ```sql
 SELECT
